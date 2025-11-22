@@ -1,0 +1,3 @@
+[submodule "shrike-lite"]
+	path = shrike-lite
+	url = https://github.com/vicharak-in/shrike-lite
